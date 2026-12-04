@@ -67,6 +67,7 @@ bind 0 NONE
 bind ' NONE
 bind ¿ NONE
 bind - NONE
+bind ? NONE
 
 bind NUMPADDIVIDE OPENCHATSLASH
 bind / OPENCHATSLASH
