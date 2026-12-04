@@ -29,12 +29,12 @@ Bartender4DB = {
 							},
 						}, -- [3]
 						{
-							["enabled"] = false,
+							["rows"] = 2,
 							["version"] = 3,
 							["position"] = {
-								["y"] = -110,
-								["x"] = -230,
-								["point"] = "CENTER",
+								["y"] = 80,
+								["x"] = 295,
+								["point"] = "BOTTOMLEFT",
 							},
 						}, -- [4]
 						{
@@ -106,9 +106,9 @@ Bartender4DB = {
 				["main"] = {
 					["version"] = 3,
 					["position"] = {
-						["y"] = -15,
-						["x"] = -80,
-						["point"] = "CENTER",
+						["y"] = 130,
+						["x"] = -280,
+						["point"] = "BOTTOM",
 					},
 				},
 			},
@@ -119,8 +119,8 @@ Bartender4DB = {
 					["version"] = 3,
 					["position"] = {
 						["y"] = 46,
-						["x"] = -360,
-						["point"] = "BOTTOM",
+						["x"] = 165,
+						["point"] = "BOTTOMLEFT",
 					},
 				},
 			},
