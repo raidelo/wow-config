@@ -38,6 +38,13 @@ bind SHIFT-B NONE
 bind SHIFT-N NONE
 bind SHIFT-S CLICK BT4Button36:LeftButton
 
+bind ALT-Q CLICK BT4Button37:LeftButton
+bind ALT-E CLICK BT4Button38:LeftButton
+bind BUTTON3 CLICK BT4Button39:LeftButton
+bind SHIFT-BUTTON3 CLICK BT4Button40:LeftButton
+bind CTRL-BUTTON3 CLICK BT4Button41:LeftButton
+bind ALT-BUTTON3 CLICK BT4Button42:LeftButton
+
 bind SHIFT-Q CLICK BT4Button49:LeftButton
 bind SHIFT-E CLICK BT4Button50:LeftButton
 bind SHIFT-R CLICK BT4Button51:LeftButton
